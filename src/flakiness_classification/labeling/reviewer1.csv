@@ -1,0 +1,51 @@
+username,score,testId,comment
+Reviewer1,3,AttributesWithJAXBTest.testTwoAttributes,unordered collection
+Reviewer1,2,CheckoutTest.TestBlikDetailsSerialization,unordered collection
+Reviewer1,2,CheckoutTest.TestDateSerializers,unordered collection
+Reviewer1,2,CheckoutTest.TestKlarnaDetailsSerialization,unordered collection
+Reviewer1,2,CheckoutTest.TestPayPalDetails,unordered collection
+Reviewer1,4,CheckoutTest.testPaymentsRequestWithXidAndCavv,"unordered collection, but collection unknown"
+Reviewer1,2,ConfigProvider_CacheMessagePublisher_Test.test,unordered collection
+Reviewer1,4,DayPairsHelperTest.testGenerateNewDayPairsWithSmallestWeight,"unordered collection, but from unknown collection"
+Reviewer1,5,DefaultLevelTest.testDefaultLevel,global variable
+Reviewer1,4,EnumPropertyParameterTypesTest.whenConstrained,global variable
+Reviewer1,2,EnumUtilTest.getFieldNamesTest,unordered collection
+Reviewer1,5,ExhaustingAGivenSetButIncludingAnotherTest.enums,global variable 
+Reviewer1,4,ExhaustingAGivenSetButIncludingAnotherTest.primitiveFloats,global variable
+Reviewer1,4,ExhaustingAGivenSetTest.manyParametersWithBooleanAndEnum,global variable
+Reviewer1,4,ExhaustingAGivenSetTest.strings,global variables
+Reviewer1,5,FileUtilsTest.testDiskClean,"I/O-related, but file content not known to dev"
+Reviewer1,2,GsonFieldNamePolicyTest.testMarshalPojo,unordered collection
+Reviewer1,4,GsonMarshalExclusionTest.testMarshalAndUnmarshalPojoWithExclusion,"unordered collection, but unknown collection type"
+Reviewer1,2,HeaderHandlerTest.testPetstoreHeader,Unordered Collection
+Reviewer1,2,ImportHooksTest.createUserTest,unordered collection
+Reviewer1,2,Issue1177_2.test_for_issue,"unordered collection, is the fix really non-flaky?"
+Reviewer1,2,Issue2430.testForIssue2,unordered collection
+Reviewer1,2,JSONPath_reverse_test.test_reserve,Unordered Collection
+Reviewer1,2,JsonEncoderTest.encodesObject,Unordered Collection
+Reviewer1,5,LambdaPropertyParameterTypesTest.unboxingAFoo,global variable
+Reviewer1,2,LookupCacheKeyTest.serializePrefixOnly,unordered collection
+Reviewer1,2,ModifiablesTest.modifiableImmutableCollections,unordered collection
+Reviewer1,2,NotificationTest.testGsonAndJacksonSerializeNotificationRequest,unordered collection
+Reviewer1,2,OneOrMoreTest.shouldAddItemsWithDeduplicate,unordered collection
+Reviewer1,5,PortalRegistryTest.discoverService,global variable
+Reviewer1,3,ProcessingKafkaConsumerTest.rebalanceListener_onPartitionsAssigned,"unordered collection, but unknown collection type"
+Reviewer1,4,RdapResponseJsonTest.nameserver_serialization_test,"unordered collection, but unknown data structure"
+Reviewer1,5,ReflectionTest.findingAnnotationsRecursively,unknown object structure
+Reviewer1,2,RestProducerInvocationCreatorTest.should_failed_when_not_defined_any_schema,unordered collection
+Reviewer1,5,SamplingButAlsoIncludingAGivenSetTest.wrapperBooleans,global variable 
+Reviewer1,4,SaveOriginalPostRequestTestCase.testParametersFromOriginalPostRequest,"unordered collection, but from unknown data structure"
+Reviewer1,2,ShenyuClientRegisterGrpcServiceImplTest.testBuildHandle,Unordered Collection
+Reviewer1,2,SpringGsonFieldNamePolicyTest.testMarshalPojo,unordered collection
+Reviewer1,4,StreamingJobGraphGeneratorTest.testSlotSharingOnAllVerticesInSameSlotSharingGroupByDefaultEnabled,"unordered collection, but variable name suggests order"
+Reviewer1,3,TestClusterInfo.whenSerializingClusterInfo,"unordered collection, but unknown collection type"
+Reviewer1,5,TestCompareFuzzyHash.testSsdeepCompareFuzzyHashMultipleMatches,out of context fix
+Reviewer1,2,TestHBase_1_1_2_ClientService.testScan,Unordered Collection
+Reviewer1,5,TestRestClientRequestImpl.testCookie,no idea
+Reviewer1,2,TestScanHBase.testScanToContentWithQualifierAndValueJSON,unordered collection
+Reviewer1,5,ToStringBuilderTest.testSimpleReflectionStatics,wtf
+Reviewer1,1,UrlUtilsTest.testParamsMapToString,unordered collection
+Reviewer1,2,V20161215163900_MoveIndexSetDefaultConfigTest.upgrade,unordered collection
+Reviewer1,1,ViewRequirementsTest.mergesMultipleResultsFromMultipleChecksWithConflictingKeys,unordered collection
+Reviewer1,2,WriteDuplicateType.test_dupType2,unordered collection; is the fix flaky?
+Reviewer1,5,XmlHttpResponseTest.testCheckXPathsIncorrect,out of scope fix

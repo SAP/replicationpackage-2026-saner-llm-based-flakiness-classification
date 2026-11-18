@@ -1,0 +1,51 @@
+username,score,testId,comment
+Reviewer2,3,AttributesWithJAXBTest.testTwoAttributes,ordering but not the solution i thought
+Reviewer2,1,CheckoutTest.TestBlikDetailsSerialization,use json assert to ignore ordering
+Reviewer2,1,CheckoutTest.TestDateSerializers,json string comparison
+Reviewer2,1,CheckoutTest.TestKlarnaDetailsSerialization,
+Reviewer2,1,CheckoutTest.TestPayPalDetails,possible as key value ordering is assumed to be the same while it's not
+Reviewer2,5,CheckoutTest.testPaymentsRequestWithXidAndCavv,more context needed
+Reviewer2,4,ConfigProvider_CacheMessagePublisher_Test.test,wrong keys ordering can be identified but not the solution i would expect
+Reviewer2,4,DayPairsHelperTest.testGenerateNewDayPairsWithSmallestWeight,i knew that it's about contains function ordering but i know it because i already seen this problem
+Reviewer2,5,DefaultLevelTest.testDefaultLevel,global variable
+Reviewer2,3,EnumPropertyParameterTypesTest.whenConstrained,clearing
+Reviewer2,5,EnumUtilTest.getFieldNamesTest,dont understand what all this Util things doing
+Reviewer2,2,ExhaustingAGivenSetButIncludingAnotherTest.enums,now i can detect it because i have seen the issue with iterations property from previous tests
+Reviewer2,2,ExhaustingAGivenSetButIncludingAnotherTest.primitiveFloats,iterations
+Reviewer2,4,ExhaustingAGivenSetTest.manyParametersWithBooleanAndEnum,iterations
+Reviewer2,4,ExhaustingAGivenSetTest.strings,iterations and clear
+Reviewer2,5,FileUtilsTest.testDiskClean,why writing necessary?
+Reviewer2,2,GsonFieldNamePolicyTest.testMarshalPojo,string comparison ordering but different solution
+Reviewer2,4,GsonMarshalExclusionTest.testMarshalAndUnmarshalPojoWithExclusion,assert equals is supicious but would not have exact solution as fix
+Reviewer2,2,HeaderHandlerTest.testPetstoreHeader,i had a sense for using requestHeaders being used for getting the response body
+Reviewer2,2,ImportHooksTest.createUserTest,assumed ordering therefore possible to detect
+Reviewer2,3,Issue1177_2.test_for_issue,linked hash map
+Reviewer2,1,Issue2430.testForIssue2,assertEquals on strings will likely fail due to unordered structure
+Reviewer2,2,JSONPath_reverse_test.test_reserve,assertEquals with strings will likely fail
+Reviewer2,1,JsonEncoderTest.encodesObject,string comparison will fail
+Reviewer2,5,LambdaPropertyParameterTypesTest.unboxingAFoo,this depends on global iterations variable
+Reviewer2,4,LookupCacheKeyTest.serializePrefixOnly,it's usually assumed that contains api do not care about ordering but i would not know
+Reviewer2,2,ModifiablesTest.modifiableImmutableCollections,order when checking values and keyset
+Reviewer2,1,NotificationTest.testGsonAndJacksonSerializeNotificationRequest,the same json ordering
+Reviewer2,2,OneOrMoreTest.shouldAddItemsWithDeduplicate,ordering with contain
+Reviewer2,5,PortalRegistryTest.discoverService,i think you need more context to identify it
+Reviewer2,2,ProcessingKafkaConsumerTest.rebalanceListener_onPartitionsAssigned,contain any order
+Reviewer2,5,RdapResponseJsonTest.nameserver_serialization_test,no idea how reordering the key values solves the problem
+Reviewer2,5,ReflectionTest.findingAnnotationsRecursively,more context needed to identify
+Reviewer2,4,RestProducerInvocationCreatorTest.should_failed_when_not_defined_any_schema,ordering problem but thought of different solutions
+Reviewer2,4,SamplingButAlsoIncludingAGivenSetTest.wrapperBooleans,thought it will fail due to the last assert but not for the iterations reason
+Reviewer2,2,SaveOriginalPostRequestTestCase.testParametersFromOriginalPostRequest,intuitive to compare them separately instead of joined version
+Reviewer2,1,ShenyuClientRegisterGrpcServiceImplTest.testBuildHandle,"the ""assertEquals(actual expected)"" was quite suspicios therefore detectable"
+Reviewer2,2,SpringGsonFieldNamePolicyTest.testMarshalPojo,string comparison ordering but different solution
+Reviewer2,5,StreamingJobGraphGeneratorTest.testSlotSharingOnAllVerticesInSameSlotSharingGroupByDefaultEnabled,there is no way i can detect the problem here
+Reviewer2,5,TestClusterInfo.whenSerializingClusterInfo,
+Reviewer2,5,TestCompareFuzzyHash.testSsdeepCompareFuzzyHashMultipleMatches,no way i can tell this is flaky test as i dont know the context of those attributes (strings)
+Reviewer2,5,TestHBase_1_1_2_ClientService.testScan,to detect you need to know how hashmap and linkedhashmap works on java
+Reviewer2,3,TestRestClientRequestImpl.testCookie,identified the bug but had different solution
+Reviewer2,4,TestScanHBase.testScanToContentWithQualifierAndValueJSON,i know the difference between hashmap and linked hashmap but there is no way i can detect it here
+Reviewer2,4,ToStringBuilderTest.testSimpleReflectionStatics,thought of ordering in string but thought both combinations had to be checked
+Reviewer2,2,UrlUtilsTest.testParamsMapToString,use linked hash map for ordering
+Reviewer2,4,V20161215163900_MoveIndexSetDefaultConfigTest.upgrade,again contain ordering issue would not detect if i havent seen it before
+Reviewer2,3,ViewRequirementsTest.mergesMultipleResultsFromMultipleChecksWithConflictingKeys,contains
+Reviewer2,1,WriteDuplicateType.test_dupType2,use linkedhashmap
+Reviewer2,5,XmlHttpResponseTest.testCheckXPathsIncorrect,
